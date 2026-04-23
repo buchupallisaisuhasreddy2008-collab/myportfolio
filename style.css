@@ -1,0 +1,92 @@
+
+body{
+    margin: 10px;
+    font-size: 15px;
+    background-color: azure;
+}
+header{
+    height: 100vh;
+    background-color: burlywood;
+    color: blanchedalmond;
+}
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+header h1{
+    margin: 0;
+}
+.button{
+    height: 20pc;
+    width: 140px;
+    border: none;
+    border-radius: 10px;
+
+}
+.button:hover{
+    color: chartreuse;
+    background-color: brown;
+    cursor: pointer;
+}
+
+
+section{
+    height: 100vh;
+    border: 2px solid gray;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+#skills{
+    text-align: center;
+    color: chocolate;
+    font-size: large;
+    
+}
+#skills h1{
+    color: firebrick;
+}
+#projects{
+    background-color: cadetblue;
+}
+#about{
+    background-color: lightgreen;
+    
+}
+.submit{
+    height: 40px;
+    width: 140px;
+    border: none;
+    border-radius: 10px;
+    cursor: cell;
+    background-color: blue;
+    color: antiquewhite;
+    text-align:center ;
+}
+
+.submit:hover{
+    color: antiquewhite;
+    background-color: green;
+    
+
+}
+input{
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+footer{
+    height: 124px;
+    color: white;
+    background-color: black;
+    
+}
+.fixedbutton{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    height: 70px;
+    width: 70px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    background-color: blue;
+    color: bisque;
+}
